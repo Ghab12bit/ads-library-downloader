@@ -1,0 +1,4 @@
+.ald-btn{display:inline-block;margin:6px 0 2px;padding:4px 10px;border:0;border-radius:6px;
+  background:#1F1F1F;color:#FFFFFF;font:600 12px/1.4 "Segoe UI",system-ui,sans-serif;cursor:pointer}
+.ald-btn:hover{background:#3A7D5C}
+.ald-btn:disabled{opacity:.6;cursor:default}
